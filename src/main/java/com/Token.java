@@ -24,6 +24,11 @@ public final class Token {
         return linha;
     }
 
+
+    @Override
+    public String toString(){
+        return String.format("%-14s %s (linha %s)", type, lexema, linha);
+    }
     
 
 
