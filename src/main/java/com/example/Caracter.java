@@ -1,3 +1,4 @@
+package com.example;
 public final class Caracter {
 
     private Caracter(){}
