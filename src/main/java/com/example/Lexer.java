@@ -65,7 +65,7 @@ public class Lexer {
 
         texto += leitor.lerEnquanto(Caracter::eDigito);
 
-        return new Token(Tipo.FLOAT,texto,linha);
+        return new Token(Tipo.NUM_FLOAT,texto,linha);
     }
     
     private void ignoreEspacos(){

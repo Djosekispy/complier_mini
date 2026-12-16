@@ -4,7 +4,7 @@ public final class Caracter {
     private Caracter(){}
 
     public static  boolean eDigito(char c){
-        return c >= '0' || c <= '9';
+        return c >= '0' && c <= '9';
     }
 
     public static  boolean eLetra(char c){

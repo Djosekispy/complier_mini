@@ -30,7 +30,7 @@ public class Main {
             System.err.println("Erro na leitura do arquivo: " + e.getMessage());
             return;
         }
-
+        System.out.println(" Codigo fonte: " + codigo);
 
         try {
 
@@ -38,11 +38,10 @@ public class Main {
             List<Token> tokens = new Lexer(codigo).analisar();
 
             for(Token token : tokens){
-                System.out.println(token);
+                System.out.println(token.toString());
             }
 
-            System.out.println(tokens.size() + " tokens encontrados");
-            
+
         } catch (ErroCompililador e) {
             System.err.println("Erro durante a análise lexica: " + e.getMessage());
         }
